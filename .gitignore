@@ -1,0 +1,29 @@
+# Tout est ignoré par défaut : seule la config listée plus bas est suivie.
+# (sessions, binaires téléchargés, caches, identifiants… restent hors du dépôt)
+/*
+!/.gitignore
+!/README.md
+
+!/agent/
+/agent/*
+
+# Config
+!/agent/settings.json
+!/agent/keybindings.json
+!/agent/AGENTS.md
+!/agent/SYSTEM.md
+!/agent/APPEND_SYSTEM.md
+
+# Personnalisations
+!/agent/prompts/
+!/agent/skills/
+!/agent/extensions/
+!/agent/themes/
+
+# Jamais : identifiants et secrets
+auth.json
+*.env
+.DS_Store
+
+# Dépendances npm des extensions
+node_modules/

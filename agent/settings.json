@@ -1,0 +1,9 @@
+{
+  "lastChangelogVersion": "1.9.0",
+  "defaultProvider": "xai",
+  "defaultModel": "grok-4.7",
+  "tuiMode": "regular",
+  "packages": [
+    "npm:@langfuse/pi-observability-plugin"
+  ]
+}
